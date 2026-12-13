@@ -6,10 +6,14 @@ A menu-based Java console program for the Programming Languages 3 course. It dem
 
 Requires Java (JDK) installed.
 
+**Command line:**
+
 ```
 javac Main.java
 java Main
 ```
+
+**IntelliJ:** Clone the repository, then in IntelliJ choose **File → Open** and select the project folder. Open `Main.java` and click the green **Run** button in the top right corner (or right-click `Main.java` → **Run 'Main.main()'**).
 
 ## What it does
 
